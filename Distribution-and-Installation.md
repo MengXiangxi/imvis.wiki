@@ -19,3 +19,11 @@ pip install --upgrade imvis
 ```
 
 You may also try to compile your own whl based on the source code provided on GitHub.
+
+## Using imvis
+
+It is recommended to import `imvis` in python by
+
+```python
+import imvis as iv
+```
