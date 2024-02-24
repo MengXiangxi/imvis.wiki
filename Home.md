@@ -1,1 +1,1 @@
-Welcome to the imvis wiki!
+This document explains how to use various functions in imvis.
